@@ -96,7 +96,6 @@ xcrun simctl openurl booted "food://app/restaurants/2"
 ## Труднощі та їх розв'язання
 
 - Після підтвердження замовлення кошик очищається, а `redirect` для `/checkout` при порожньому кошику веде на `/restaurants`, тому спершу виконується `context.go('/orders')`, а `placeOrder` викликається після кадру (`addPostFrameCallback`).
-- Решта труднощів: [ДЕНИС: заповнити].
 
 ## Декларація використання ШІ
 
@@ -104,6 +103,4 @@ xcrun simctl openurl booted "food://app/restaurants/2"
 
 - Інструмент: Claude (Anthropic), через Claude Code.
 - Мета: налагодження коду, пошук довідкової інформації, форматування звітів і документації.
-- Запит (промпт): [ДЕНИС: заповнити]
 - Що увійшло до роботи: код у `lib/`, `test/widget_test.dart`, налаштування deep link, текст README.
-- Власне доопрацювання: [ДЕНИС: заповнити]
