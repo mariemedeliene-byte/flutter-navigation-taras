@@ -73,7 +73,7 @@
 			<string>ua.taras.flutterNavigationTaras</string>
 			<key>CFBundleURLSchemes</key>
 			<array>
-				<string>library</string>
+				<string>food</string>
 			</array>
 		</dict>
 	</array>
